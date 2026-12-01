@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mystery Box</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h2 class="logo">Mystery Box</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#game">Play</a>
+            <a href="#profile">Profile</a>
+        </nav>
+
+        <div class="xp">
+            ⭐ XP: <span id="xp">0</span>
+        </div>
+    </header>
+
+    <main>
+
+        <section id="home" class="hero">
+            <h1>Welcome to Mystery Box</h1>
+
+            <p>
+                Every box hides a mystery.
+                Are you ready to discover it?
+            </p>
+
+            <button id="startBtn">Start Adventure</button>
+        </section>
+
+        <section id="game" class="game-section">
+
+            <h2>Choose Your Mystery</h2>
+
+            <div class="categories">
+                <button class="category" data-category="science">
+                    🔬 Science
+                </button>
+
+                <button class="category" data-category="logic">
+                    🧠 Logic
+                </button>
+
+                <button class="category" data-category="general">
+                    🌍 General Knowledge
+                </button>
+            </div>
+
+            <div class="mystery-box" id="mysteryBox">
+                <div class="box-icon">🎁</div>
+                <h3>Mystery Box</h3>
+                <p>Click to open your box!</p>
+            </div>
+
+            <div id="challenge" class="challenge hidden">
+                <h3 id="question"></h3>
+
+                <div id="answers"></div>
+
+                <button id="checkBtn">Check Answer</button>
+
+                <p id="feedback"></p>
+
+                <button id="nextBtn" class="hidden">
+                    Next Challenge
+                </button>
+            </div>
+
+        </section>
+
+        <section id="profile" class="profile">
+            <h2>Your Progress</h2>
+
+            <p>Level: <span id="level">1</span></p>
+
+            <p>Total XP: <span id="profileXP">0</span></p>
+
+            <p>Correct Answers:
+                <span id="correct">0</span>
+            </p>
+
+            <h3>Achievements</h3>
+            <p id="achievements">No achievements yet.</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Mystery Box - Discover the Unknown</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
